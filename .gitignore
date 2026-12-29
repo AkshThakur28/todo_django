@@ -1,0 +1,12 @@
+# Local data and secrets
+db.sqlite3
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# macOS
+.DS_Store
